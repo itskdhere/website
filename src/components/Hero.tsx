@@ -19,7 +19,7 @@ export default function Hero() {
       aria-label={navLinks[0].title}
     >
       <div
-        className="hidden sm:block absolute inset-0 z-10 pointer-events-none"
+        className="hidden sm:block absolute inset-0 z-0 pointer-events-none"
         aria-hidden="true"
       >
         {!isMobile && (

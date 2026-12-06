@@ -133,6 +133,7 @@ const LightRays: React.FC<LightRaysProps> = ({
       const renderer = new Renderer({
         dpr: Math.min(window.devicePixelRatio, 2),
         alpha: true,
+        premultipliedAlpha: true,
       });
       rendererRef.current = renderer;
 
@@ -244,6 +245,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
 void main() {
   vec4 color;
   mainImage(color, gl_FragCoord.xy);
+  color.rgb *= color.a;
   gl_FragColor  = color;
 }`;
 
