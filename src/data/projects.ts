@@ -1,30 +1,5 @@
 export const projectsData = [
   {
-    title: "IPL Lens (IPL 2022 Data Platform)",
-    description:
-      "A full-stack web application and data platform built for querying, analyzing, and visualizing Indian Premier League (IPL 2022) cricket data. ",
-    techStack: [
-      "TypeScript",
-      "Next.js",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Recharts",
-      "Prisma ORM",
-      "PostgreSQL",
-      "Zod",
-      "OpenAPI",
-      "Swagger UI",
-      "Docker",
-      "Docker Compose",
-      "GitHub Actions",
-      "Docker Hub",
-      "GHCR",
-      "Render",
-    ],
-    link: "https://ipl-lens.itskdhere.com",
-    source: "https://github.com/itskdhere/ipl-lens",
-  },
-  {
     title: "NoBG (Image Background Removal App)",
     description:
       "An open-source, full-stack application designed to automatically remove backgrounds from images.",
@@ -66,6 +41,24 @@ export const projectsData = [
     ],
     link: "https://dsmt.itskdhere.com",
     source: "https://github.com/itskdhere/dsmt",
+  },
+  {
+    title: "EnvLock (CLI)",
+    description: "Zero-cloud, tamper-evident encryption for your .env files.",
+    techStack: [
+      "Go",
+      "Cobra",
+      "Lipgloss",
+      "X25519",
+      "AES-256-GCM",
+      "HKDF",
+      "HMAC-SHA256",
+      "MCP",
+      "Homebrew",
+      "WinGet",
+    ],
+    link: "https://envlock.itskdhere.com",
+    source: "https://github.com/itskdhere/envlock",
   },
   {
     title: "GitID (VS Code Extension)",
